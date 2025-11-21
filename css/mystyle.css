@@ -1,0 +1,16 @@
+#titulo{
+    background-color: antiquewhite;
+}
+#tercero{
+    background-color: rgba(250, 235, 215, 0.7);
+}
+body{
+    background-image: url('../images/lobo.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+}
+#segundo{
+    color: antiquewhite;
+}

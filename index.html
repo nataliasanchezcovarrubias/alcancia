@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/mystyle.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Alcancía Digital</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <h1 id="titulo" class="display-3 text-center mt-3">Simulador de Alcancía Digital</h1>
+    <form id="formaAlcancia" class="text-center mt-5">
+        <select id="denominacion">
+            <option value="1">$1</option>
+            <option value="2">$2</option>
+            <option value="5">$5</option>
+            <option value="10">$10</option>
+            <option value="20">$20</option>
+            <option value="50">$50</option>
+            <option value="100">$100</option>
+            <option value="200">$200</option>
+            <option value="500">$500</option>
+        </select>
+        <input type="button" id="btnAhorrar" value="Ahorrar">
+        <input type="button" id="btnRetirar" value="Retirar">
+    </form>
+    <section id="segundo" class="text-center">
+        <h2 >Dinero disponible</h2>
+        <p id="saldo">$0</p>
+    </section>
+    
+    <section id="tercero" class="text-center">
+        <h2>Movimientos</h2>
+        <div id="listaMovimientos"></div>
+    </section>
+    
+    <script src="js/myScsypt.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
